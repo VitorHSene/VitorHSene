@@ -1,28 +1,34 @@
-<h1 align="center">VitorHS</h1>
+<h1 align="center">Hi, I'm Vitor 👋</h1>
+<p align="center">Game server developer · Hytale & Minecraft</p>
 
-### 👋 About
+---
 
-I've been programming for years, mostly games. Started with Minecraft plugins, ended up making whole RPG servers, and now I'm on Hytale. I also make websites when a project needs one, usually some panel or tool for the team.
+### 🎮 About
 
-Self-taught. Most of what I know I learned by breaking a live server and fixing it.
+I make game servers. Minecraft plugins first, then full RPG servers, now mostly Hytale.
 
-### 🔨 What am I up to?
+Everything I know I learned on live servers with real players on them. Usually by breaking something at 3am and fixing it before anyone noticed.
 
-Building MMORPG systems on Hytale and Minecraft: bosses and dungeons, guilds and raids, the mob AI behind them, and a lot of game design along the way.
+These days it's MMORPG stuff: skills, dungeons, bosses, guilds, and the web tools the team uses to build content.
 
-### ⚡ Technologies
+### 🧠 What I like most
 
-[![Technologies](https://skillicons.dev/icons?i=java,kotlin,python,ts,react,nextjs,nodejs,postgres,mysql,docker,linux,git)](https://skillicons.dev)
+Game AI: NPCs, mobs, bots, anything that has to decide what to do next. Making one that hits hard is easy. Making one that feels fair, that you can read, learn and finally beat, is the hard part.
 
-### 💬 Talk to me about
+### 🛠️ Made for fun
 
-- Java and Kotlin, mostly game servers (Hytale, Paper)
-- Game AI, mobs and bosses
-- React, Next.js and TypeScript
-- Node, Express, PostgreSQL and MySQL
-- Linux and Docker
-- Python scripts and tools
+- [A werewolf that hunts you by sight and sound](https://x.com/VitorHS_dev/status/2130001409567248528)
+- [Spaceships flying through endless space in Hytale](https://x.com/VitorHS_dev/status/2131588375824003075)
 
-### 📫 Contact
+### ⚡ Stack
 
-[Email](mailto:vitorh.sene@gmail.com) · [LinkedIn](https://linkedin.com/in/vitor-hugo-sene-531615243) · [YouTube](https://www.youtube.com/@VisenHS) · [X](https://x.com/VitorHS_dev)
+[![](https://skillicons.dev/icons?i=java,kotlin,python,ts,react,nextjs,postgres,docker,linux)](https://skillicons.dev)
+
+---
+
+<p align="center">
+  <a href="mailto:vitorh.sene@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/vitor-hugo-sene-531615243">LinkedIn</a> ·
+  <a href="https://www.youtube.com/@VisenHS">YouTube</a> ·
+  <a href="https://x.com/VitorHS_dev">X</a>
+</p>
