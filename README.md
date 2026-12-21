@@ -13,7 +13,7 @@ These days it's MMORPG stuff: skills, dungeons, bosses, guilds, and the web tool
 
 ### 🧠 What I like most
 
-Game AI: NPCs, mobs, bots, anything that has to decide what to do next. Making one that hits hard is easy. Making one that feels fair, that you can read, learn and finally beat, is the hard part.
+Game AI: NPCs, mobs, bots, anything that has to decide what to do next. Making one that hits hard is easy. Making one that feels fair, that you can read, learn and finally beat, is the hard part. I also love ChunkGrids of Hytale and Voxel games in general.
 
 ### 🛠️ Made for fun
 
