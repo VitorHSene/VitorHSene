@@ -13,7 +13,7 @@ These days it's MMORPG stuff: skills, dungeons, bosses, guilds, and the web tool
 
 ### 🧠 What I like most
 
-Game AI: NPCs, mobs, bots, anything that has to decide what to do next. I also love ChunkGrids of Hytale and Voxel games in general.
+Game AI: NPCs, mobs, bots, anything that has to decide what to do next. I also love modding Hytale and Voxel games in general.
 
 ### 🛠️ Made for fun
 
