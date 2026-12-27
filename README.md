@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Vitor 👋</h1>
-<p align="center">Game server developer · Hytale & Minecraft</p>
+<p align="center">Game server developer / Modder · Hytale & Minecraft</p>
 
 ---
 
